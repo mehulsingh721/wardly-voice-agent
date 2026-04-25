@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv sync *)",
+      "Bash(uv run *)",
+      "Bash(uv add *)",
+      "Bash(uv remove *)",
+      "Bash(xargs grep *)",
+      "Bash(curl -s -o /dev/null -w \"healthz=%{http_code}\\\\n\" http://127.0.0.1:8765/healthz)",
+      "Bash(curl -s -o /tmp/index.html -w \"index=%{http_code} bytes=%{size_download}\\\\n\" http://127.0.0.1:8765/)",
+      "Read(//tmp/**)",
+      "Bash(curl -s -o /tmp/detail.html -w \"detail=%{http_code} bytes=%{size_download}\\\\n\" http://127.0.0.1:8765/intakes/3b5f6ffb-b66b-4a4f-b2be-68fc6f7c8653)",
+      "Bash(curl -s -o /dev/null -w \"404 test=%{http_code}\\\\n\" http://127.0.0.1:8765/intakes/00000000-0000-0000-0000-000000000000)"
+    ]
+  }
+}
